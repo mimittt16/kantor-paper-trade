@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kantor · Paper Trade</title>
+<link rel="stylesheet" href="/style.css">
+<script defer src="/app.js"></script>
+</head>
+<body>
+<header><nav><canvas width="11" height="9" aria-hidden="true"></canvas><strong>Kantor</strong> Paper Trade <span>Paper only</span></nav></header>
+<main>
+<h1>Portfolio</h1>
+<p>Fictional memecoins · 7 simulated days · $1,000 starting cash</p>
+<div class="grid">
+<section>
+<div class="stats">
+<div>Equity<b id="equity">—</b></div>
+<div>Total P&amp;L<b id="pnl">—</b></div>
+<div>Win rate<b id="wins">—</b></div>
+<div>Max drawdown<b id="dd">—</b></div>
+</div>
+<div class="line"><h2>Equity curve</h2><output id="point"></output></div>
+<canvas id="chart" role="img" aria-label="Hourly simulated portfolio equity in dollars"></canvas>
+</section>
+<aside>
+<h2>Momentum probe</h2>
+<p>Enter after a one-hour gain. Exit at +15%, −8% or after 12 hours.</p>
+<label for="size">Order size</label>
+<select id="size"><option value="25">$25</option><option value="50" selected>$50</option><option value="100">$100</option></select>
+<label for="trigger">Entry gain</label>
+<select id="trigger"><option value="3">+3%</option><option value="5" selected>+5%</option><option value="7">+7%</option></select>
+<button id="run">Run simulation &nbsp; →</button>
+<div id="status" role="status"></div>
+</aside>
+</div>
+<section class="book">
+<div class="tabs">
+<button id="open" aria-pressed="true">Open positions</button>
+<button id="closed" aria-pressed="false">Trade history</button>
+</div>
+<div class="scroll"><table><thead></thead><tbody></tbody></table></div>
+</section>
+<footer>Simulated USD · No real orders · For education only. Not financial advice.</footer>
+</main>
+</body></html>
